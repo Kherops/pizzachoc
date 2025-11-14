@@ -1,0 +1,40 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="800" fill="#C9E400"/>
+  
+  <!-- Pizza base -->
+  <circle cx="400" cy="400" r="280" fill="#F4D03F"/>
+  
+  <!-- Crust -->
+  <circle cx="400" cy="400" r="280" fill="none" stroke="#D4A017" stroke-width="40"/>
+  
+  <!-- Sauce -->
+  <circle cx="400" cy="400" r="240" fill="#E74C3C"/>
+  
+  <!-- Cheese -->
+  <circle cx="400" cy="400" r="240" fill="#F9E79F" opacity="0.7"/>
+  
+  <!-- Toppings - pepperoni slices -->
+  <circle cx="350" cy="350" r="35" fill="#9B1A2D"/>
+  <circle cx="450" cy="350" r="35" fill="#9B1A2D"/>
+  <circle cx="350" cy="450" r="35" fill="#9B1A2D"/>
+  <circle cx="450" cy="450" r="35" fill="#9B1A2D"/>
+  <circle cx="400" cy="400" r="35" fill="#9B1A2D"/>
+  <circle cx="320" cy="400" r="30" fill="#9B1A2D"/>
+  <circle cx="480" cy="400" r="30" fill="#9B1A2D"/>
+  <circle cx="400" cy="320" r="30" fill="#9B1A2D"/>
+  <circle cx="400" cy="480" r="30" fill="#9B1A2D"/>
+  
+  <!-- Basil leaves -->
+  <ellipse cx="380" cy="380" rx="15" ry="25" fill="#27AE60" transform="rotate(30 380 380)"/>
+  <ellipse cx="420" cy="420" rx="15" ry="25" fill="#27AE60" transform="rotate(-20 420 420)"/>
+  <ellipse cx="360" cy="440" rx="15" ry="25" fill="#27AE60" transform="rotate(45 360 440)"/>
+  
+  <!-- Text overlay -->
+  <text x="400" y="720" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    PIZZA PLACEHOLDER
+  </text>
+  <text x="400" y="760" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" text-anchor="middle">
+    Replace with actual photo
+  </text>
+</svg>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Pizza-Chic Pizza-Choc - Cagnes-sur-Mer</title>
+    <meta name="description" content="Pizzeria à Cagnes-sur-Mer (06800). Pizzas artisanales, crêpes, burgers, sandwichs. Livraison rapide. Commandez au 04 92 08 07 97. Les bons produits chez vous !">
+    <meta name="keywords" content="pizza Cagnes-sur-Mer, pizzeria 06800, livraison pizza, pizza artisanale, crêpes, burgers, sandwichs, restaurant Cagnes-sur-Mer">
+    <meta name="author" content="Pizza Chic Pizza Choc">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.pizzachicpizzachoc.fr">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pizzachicpizzachoc.fr">
+    <meta property="og:title" content="Pizza Chic Pizza Choc - Pizzeria Cagnes-sur-Mer">
+    <meta property="og:description" content="Pizzas artisanales, crêpes, burgers et sandwichs. Livraison rapide à Cagnes-sur-Mer. Commandez au 04 92 08 07 97">
+    <meta property="og:image" content="https://www.pizzachicpizzachoc.fr/assets/logo.png">
+    <meta property="og:locale" content="fr_FR">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.pizzachicpizzachoc.fr">
+    <meta name="twitter:title" content="Pizza Chic Pizza Choc - Pizzeria Cagnes-sur-Mer">
+    <meta name="twitter:description" content="Pizzas artisanales, crêpes, burgers et sandwichs. Livraison rapide à Cagnes-sur-Mer">
+    <meta name="twitter:image" content="https://www.pizzachicpizzachoc.fr/assets/logo.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Pizza Chic Pizza Choc",
+      "image": "https://www.pizzachicpizzachoc.fr/assets/logo.png",
+      "@id": "https://www.pizzachicpizzachoc.fr",
+      "url": "https://www.pizzachicpizzachoc.fr",
+      "telephone": "+33492080797",
+      "priceRange": "€€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14 Rue Soutine",
+        "addressLocality": "Cagnes-sur-Mer",
+        "postalCode": "06800",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.6644,
+        "longitude": 7.1481
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "11:00",
+          "closes": "13:15"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "18:15",
+          "closes": "21:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "18:15",
+          "closes": "21:30"
+        }
+      ],
+      "servesCuisine": ["Pizza", "Crêpes", "Burgers", "Sandwichs", "Salades"],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100057261437885",
+        "https://www.instagram.com/pizzachicpizzachoc/"
+      ]
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#accueil">
+                    <img src="assets/logo.png" alt="Pizza Chic Pizza Choc" class="logo">
+                </a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#qualite" class="nav-link">Qualité</a></li>
+                <li><a href="#livraison" class="nav-link">Livraison</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <div class="nav-liste" onclick="liste.showListeModal()" title="Ma liste de commande">
+                        <span class="nav-liste-icon"> 📋</span>
+                        <span id="listeCounter">0</span>
+                    </div>
+                </li>
+                <li><a href="tel:+33492080797" class="nav-cta">Commander</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Les Bons Produits Chez Vous</h1>
+            <p class="hero-subtitle">Pizzas artisanales préparées avec des ingrédients frais et livrées rapidement à votre porte</p>
+            <div class="hero-cta-group">
+                <a href="tel:+33492080797" class="btn btn-primary">Commander Maintenant</a>
+                <a href="#menu" class="btn btn-secondary">Voir le Menu</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container-full">
+            <div class="section-header">
+                <h2 class="section-title">Notre Menu Complet</h2>
+                <p class="section-subtitle">Découvrez toutes nos spécialités préparées avec passion</p>
+            </div>
+
+            <!-- Menu Category Tabs -->
+            <div class="menu-tabs-wrapper">
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-category="pizzas">🍕 Pizzas</button>
+                    <button class="menu-tab" data-category="crepes">🥞 Crêpes</button>
+                    <button class="menu-tab" data-category="salades">🥗 Salades</button>
+                    <button class="menu-tab" data-category="burgers">🍔 Burgers</button>
+                    <button class="menu-tab" data-category="sandwichs">🌭 Sandwichs</button>
+                    <button class="menu-tab" data-category="pates">🍝 Pâtes</button>
+                    <button class="menu-tab" data-category="texmex">🌶️ Tex Mex</button>
+                    <button class="menu-tab" data-category="tacos">🌮 Tacos</button>
+                    <button class="menu-tab" data-category="wraps">🌯 Wraps</button>
+                    <button class="menu-tab" data-category="desserts">🍰 Desserts</button>
+                    <button class="menu-tab" data-category="boissons">🥤 Boissons</button>
+                </div>
+            </div>
+
+            <!-- Menu Content -->
+            <div class="menu-content">
+                
+                <!-- PIZZAS -->
+                <div class="menu-category active" id="category-pizzas">
+                    <div class="promo-banner">⚡ TOUS LES MIDIS -2€ SUR TOUTES LES PIZZAS ⚡</div>
+                    <div class="menu-list" id="pizzas-list"></div>
+                    <div class="menu-extras">
+                        <p><strong>Ingrédient supplémentaire:</strong> Ø31cm: 1,50€ / Ø40cm: 2,50€</p>
+                        <p><strong>Supplément Pâte Épaisse ou Torsade:</strong> Ø31cm: 2,00€ / Ø40cm: 3,00€</p>
+                    </div>
+                </div>
+
+                <!-- Other categories will be populated by JavaScript -->
+                <div class="menu-category" id="category-crepes"></div>
+                <div class="menu-category" id="category-salades"></div>
+                <div class="menu-category" id="category-burgers"></div>
+                <div class="menu-category" id="category-sandwichs"></div>
+                <div class="menu-category" id="category-pates"></div>
+                <div class="menu-category" id="category-texmex"></div>
+                <div class="menu-category" id="category-tacos"></div>
+                <div class="menu-category" id="category-wraps"></div>
+                <div class="menu-category" id="category-desserts"></div>
+                <div class="menu-category" id="category-boissons"></div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Quality Section -->
+    <section class="quality" id="qualite">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Engagement</h2>
+                <p class="section-subtitle">Ce qui fait la différence Pizza Chic Pizza Choc</p>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="quality-title">Produits Frais</h3>
+                    <p class="quality-description">Ingrédients sélectionnés quotidiennement auprès de producteurs locaux</p>
+                </div>
+
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3 class="quality-title">Livraison Rapide</h3>
+                    <p class="quality-description">Votre pizza chaude chez vous en moins de 30 minutes</p>
+                </div>
+
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"/>
+                            <path d="M4 6v12c0 1.1.9 2 2 2h14v-4"/>
+                            <path d="M18 12a2 2 0 0 0-2 2c0 1.1.9 2 2 2h4v-4h-4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="quality-title">Prix Honnêtes</h3>
+                    <p class="quality-description">Qualité premium sans compromettre votre budget</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Zone Section -->
+    <section class="delivery" id="livraison">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Zones de Livraison</h2>
+                <p class="section-subtitle">Deux numéros pour mieux vous servir</p>
+            </div>
+            <div class="delivery-zones">
+                <!-- Zone 1 -->
+                <div class="delivery-zone-card">
+                    <div class="zone-phone">
+                        <a href="tel:0492080797" class="phone-number">04 92 08 07 97</a>
+                    </div>
+                    <div class="zone-minimum">
+                        Minimum de livraison <strong>10,00€</strong>
+                    </div>
+                    <div class="zone-cities">
+                        <h4>Villes desservies :</h4>
+                        <ul>
+                            <li>Cagnes sur Mer</li>
+                            <li>Saint Laurent du Var</li>
+                            <li>Villeneuve Loubet</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Zone 2 -->
+                <div class="delivery-zone-card">
+                    <div class="zone-phone">
+                        <a href="tel:0492027130" class="phone-number">04 92 02 71 30</a>
+                    </div>
+                    <div class="zone-minimum">
+                        Minimum de livraison <strong>25,00€</strong>
+                    </div>
+                    <div class="zone-cities">
+                        <h4>Villes desservies :</h4>
+                        <ul>
+                            <li>La Colle sur Loup</li>
+                            <li>Saint Paul de Vence</li>
+                            <li>La Gaude</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#accueil">
+                        <img src="assets/logo2.png" alt="Pizza Chic Pizza Choc" class="footer-logo">
+                    </a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Horaires d'ouverture</h4>
+                    <div class="footer-hours">
+                        <p><strong>Du lundi au vendredi</strong></p>
+                        <p>de 11h à 13h15 et de 18h15 à 21h30</p>
+                        <p style="margin-top: 0.75rem;"><strong>— Fermé le samedi</strong></p>
+                        <p style="margin-top: 0.75rem;"><strong>Dimanche et jours fériés</strong></p>
+                        <p>de 18h15 à 21h30</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-list">
+                        <li><a href="tel:+33492080797">04 92 08 07 97</a></li>
+                        <li><a href="mailto:pizzachicpizzachoc@orange.fr">pizzachicpizzachoc@orange.fr</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=14+Rue+Soutine,+06800+Cagnes-sur-Mer" target="_blank" rel="noopener noreferrer">14 Rue Soutine, 06800 Cagnes-sur-Mer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Suivez-nous</h4>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=100057261437885" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/pizzachicpizzachoc/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pizza Chic Pizza Choc. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Ma Liste -->
+    <div id="listeModal" class="liste-modal">
+        <div class="liste-modal-content">
+            <div class="liste-modal-header">
+                <h2>📋 Ma Liste de Commande</h2>
+                <button class="liste-close" onclick="liste.closeModal()">&times;</button>
+            </div>
+            <div class="liste-modal-body" id="listeContent">
+                <!-- Contenu dynamique -->
+            </div>
+        </div>
+    </div>
+
+    <script src="menu-generator.js"></script>
+    <script src="menu-complete.js"></script>
+    <script src="menu-gen-v2.js"></script>
+    <script src="liste.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

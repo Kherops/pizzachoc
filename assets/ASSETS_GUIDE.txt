@@ -1,0 +1,87 @@
+PIZZA CHIC PIZZA CHOC - ASSETS GUIDE
+=====================================
+
+Please place the following images in this folder:
+
+REQUIRED IMAGES:
+----------------
+
+1. logo.png
+   - Your Pizza Chic Pizza Choc logo
+   - Format: PNG with transparent background
+   - Recommended size: 500x200px
+   - This will appear in the navigation bar and footer
+
+2. pizza-margherita.jpg
+   - Photo of Margherita pizza
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+3. pizza-regina.jpg
+   - Photo of Regina pizza
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+4. pizza-4fromages.jpg
+   - Photo of 4 Fromages pizza
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+5. pizza-pepperoni.jpg
+   - Photo of Pepperoni pizza
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+6. pizza-vegetarienne.jpg
+   - Photo of Végétarienne pizza
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+7. pizza-calzone.jpg
+   - Photo of Calzone
+   - Format: JPG
+   - Recommended size: 800x800px
+   - Optimized for web (< 200KB)
+
+OPTIONAL (for enhanced design):
+--------------------------------
+
+8. hero-bg.jpg
+   - Background image for hero section
+   - Format: JPG
+   - Recommended size: 1920x1080px
+   - Blurred pizza kitchen scene or pizza close-up
+   - Optimized for web (< 500KB)
+
+IMAGE OPTIMIZATION TIPS:
+------------------------
+
+- Use tools like TinyPNG or ImageOptim to compress images
+- Maintain aspect ratio when resizing
+- Use high-quality source images
+- Ensure good lighting and professional appearance
+- Consider using a consistent photography style
+
+FREE STOCK PHOTO RESOURCES:
+---------------------------
+
+If you need placeholder images:
+- Unsplash.com (search "pizza")
+- Pexels.com (search "pizza")
+- Pixabay.com (search "pizza")
+
+Remember to replace these with your actual pizza photos!
+
+BRAND COLORS FOR REFERENCE:
+---------------------------
+
+Lime Green: #C9E400
+Deep Red: #9B1A2D
+White: #FFFFFF
+
+Ensure your photos complement these brand colors.
